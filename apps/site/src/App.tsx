@@ -607,12 +607,14 @@ export default function App() {
       /* Storage may be disabled. */
     }
   }, [theme, preference])
-  if (location.pathname !== "/") {
+  const basePath = import.meta.env.BASE_URL.replace(/\/$/, "")
+  const currentPath = location.pathname.replace(/\/$/, "")
+  if (currentPath !== basePath) {
     return (
       <div className="page">
         <main className="intro">
           <h1>Page not found.</h1>
-          <a href="/" className="intro-link">
+          <a href={import.meta.env.BASE_URL} className="intro-link">
             Back to Liquid Glass
           </a>
         </main>
