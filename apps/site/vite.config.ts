@@ -37,6 +37,7 @@ function libraryReload(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: process.env.GITHUB_ACTIONS ? "/liquid-glass/" : "/",
   plugins: [libraryReload(), react(), tailwindcss()],
   css: {
     postcss: {
