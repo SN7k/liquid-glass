@@ -59,11 +59,11 @@
   "homepage": "https://liquid-glass.glassapp.dev",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Glass-HQ/liquid-glass.git",
+    "url": "git+https://github.com/SN7k/liquid-glass.git",
     "directory": "packages/liquid-glass"
   },
   "bugs": {
-    "url": "https://github.com/Glass-HQ/liquid-glass/issues"
+    "url": "https://github.com/SN7k/liquid-glass/issues"
   },
   "publishConfig": {
     "access": "public"

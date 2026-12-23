@@ -1,7 +1,7 @@
 const widths = [640, 1024, 1536, 2048, 3072] as const
 
 export function wallpaperImage(tone: "day" | "night", sizes: string) {
-  const base = `/wallpapers/duo-${tone}`
+  const base = `${import.meta.env.BASE_URL}wallpapers/duo-${tone}`
   return {
     src: `${base}-2048.webp`,
     srcSet: [
