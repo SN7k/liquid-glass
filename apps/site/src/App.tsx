@@ -72,7 +72,7 @@ import { SiteMaterialProvider, useSiteMaterial } from "./SiteMaterial"
 import { highlight } from "./highlight"
 import { installCommand, usageCode } from "./usage"
 import { Sidebar, SidebarContent, SidebarGroup, SidebarGroupLabel, SidebarMenu, SidebarMenuItem, SidebarMenuButton, SidebarProvider, SidebarTrigger, useSidebar } from "@/components/ui/sidebar"
-const repo = "https://github.com/Glass-HQ/liquid-glass"
+const repo = "https://github.com/SN7k/liquid-glass"
 function Copy({ text }: { text: string }) {
   const [copied, setCopied] = useState(false)
   return (

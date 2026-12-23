@@ -174,7 +174,7 @@ function MessagesScene({ blur }: { blur: BlurProps }) {
     <GlassScrollEdges target={scroller} size={120} {...blur} />
     <div className="messages-bar">
       <GlassButton size="icon" className="chrome-button" aria-label="Back"><Icon icon={ArrowLeft01Icon} /></GlassButton>
-      <GlassSurface radius={19} className="messages-contact"><img className="messages-avatar" src="/avatars/maya.svg" alt="" />Maya</GlassSurface>
+      <GlassSurface radius={19} className="messages-contact"><img className="messages-avatar" src={`${import.meta.env.BASE_URL}avatars/maya.svg`} alt="" />Maya</GlassSurface>
       <GlassButton size="icon" className="chrome-button" aria-label="FaceTime"><Icon icon={Video01Icon} /></GlassButton>
     </div>
     <form className="messages-composer" onSubmit={send}>
@@ -202,7 +202,7 @@ function ArticleScene({ blur, appearance }: { blur: BlurProps; appearance: Glass
         <header className="article-header">
           <h1>The quiet edge of the desert</h1>
           <p className="article-dek">An hour on foot past the end of the road, the dunes keep the last of the light long after the valley has gone blue.</p>
-          <p className="article-byline"><img src="/avatars/jonah.svg" alt="" /><span><strong>Jonah Reyes</strong> · October 6 · 6 min read</span></p>
+          <p className="article-byline"><img src={`${import.meta.env.BASE_URL}avatars/jonah.svg`} alt="" /><span><strong>Jonah Reyes</strong> · October 6 · 6 min read</span></p>
         </header>
         <figure>
           <GlassShape radius={25.5} render={<img className="article-hero" {...wallpaperImage(hero, articleSizes)} alt="Dunes below a mountain ridge" />} />

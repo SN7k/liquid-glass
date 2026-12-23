@@ -18,7 +18,7 @@ import "@glass-sdk/liquid-glass/styles.css";
 
 <GlassScene style={{ height: 240 }}>
   <GlassContent>
-    <img src="/landscape.jpg" alt="Mountain lake"
+    <img src="https://raw.githubusercontent.com/SN7k/liquid-glass/main/apps/site/public/wallpapers/duo-day-2048.webp" alt="Mountain lake"
       style={{ width: "100%", height: "100%", objectFit: "cover" }} />
   </GlassContent>
   <GlassButton material="regular" style={{ position: "absolute", left: 24, top: 24 }}>

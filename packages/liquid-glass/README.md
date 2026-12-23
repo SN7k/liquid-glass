@@ -2,7 +2,7 @@
 
 Glass surfaces and controls for React, the web, and Electron. Clear and Regular materials support light and dark appearances and refract live content.
 
-[Examples and component reference](https://liquid-glass.glassapp.dev/#examples) · [GitHub](https://github.com/Glass-HQ/liquid-glass)
+[Examples and component reference](https://liquid-glass.glassapp.dev/#examples) · [GitHub](https://github.com/SN7k/liquid-glass)
 
 ## Install
 
@@ -20,7 +20,7 @@ export function Example() {
   return (
     <GlassScene material="regular" appearance="light" style={{ height: 320 }}>
       <GlassContent>
-        <img src="/landscape.jpg" alt="Mountain lake"
+        <img src="https://raw.githubusercontent.com/SN7k/liquid-glass/main/apps/site/public/wallpapers/duo-day-2048.webp" alt="Mountain lake"
           style={{ width: "100%", height: "100%", objectFit: "cover" }} />
       </GlassContent>
       <GlassSurface radius={28}
@@ -147,7 +147,7 @@ Switches accept Base UI switch props, including `checked`, `defaultChecked`, `on
 ```tsx
 <GlassScene style={{ height: 320, overflow: "hidden" }}>
   <GlassContent>
-    <img src="/landscape.jpg" alt="Mountain lake"
+    <img src="https://raw.githubusercontent.com/SN7k/liquid-glass/main/apps/site/public/wallpapers/duo-day-2048.webp" alt="Mountain lake"
       style={{ width: "100%", height: "100%", objectFit: "cover" }} />
   </GlassContent>
   <GlassProgressiveBlur edge="bottom" size={80} blur={20} />
@@ -185,7 +185,7 @@ The viewport needs an explicit height and scrolling overflow. Keep fixed headers
 `GlassShape` clips images and content to continuous corners without needing a scene:
 
 ```tsx
-<GlassShape radius={28} render={<img src="/cover.jpg" alt="Album cover" />} />
+<GlassShape radius={28} render={<img src="https://raw.githubusercontent.com/SN7k/liquid-glass/main/apps/site/public/wallpapers/duo-day-2048.webp" alt="Mountain lake" />} />
 <GlassShape radius={40} style={{ padding: 4 }}>
   <GlassShape concentric={{ inset: 4 }} radius={8}>Nested content</GlassShape>
 </GlassShape>
@@ -233,4 +233,4 @@ vgpu renders WGSL material maps; SVG filters apply them to live DOM content. Map
 
 ## Contributing and license
 
-See [Contributing](https://github.com/Glass-HQ/liquid-glass/blob/main/CONTRIBUTING.md). Licensed under [MIT](LICENSE).
+See [Contributing](https://github.com/SN7k/liquid-glass/blob/main/CONTRIBUTING.md). Licensed under [MIT](LICENSE).

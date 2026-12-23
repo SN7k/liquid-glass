@@ -115,7 +115,7 @@ import "@glass-sdk/liquid-glass/styles.css";
 
 <GlassScene material="${material}" appearance="${appearance}" style={{ height: 400 }}>
   <GlassContent>
-    <img src="/landscape.jpg" alt="Mountain landscape"
+    <img src="https://raw.githubusercontent.com/SN7k/liquid-glass/main/apps/site/public/wallpapers/duo-day-2048.webp" alt="Mountain landscape"
       style={{ width: "100%", height: "100%", objectFit: "cover" }} />
   </GlassContent>
   <div style={{ position: "absolute", inset: 0, display: "grid", placeContent: "center", gap: 24 }}>
@@ -134,7 +134,7 @@ import "@glass-sdk/liquid-glass/styles.css";
 
 <GlassScene material="${material}" appearance="${appearance}" style={{ height: 390, overflow: "hidden", borderRadius: 16 }}>
   <GlassContent>
-    <img src="/landscape.jpg" alt="Mountain landscape"
+    <img src="https://raw.githubusercontent.com/SN7k/liquid-glass/main/apps/site/public/wallpapers/duo-day-2048.webp" alt="Mountain landscape"
       style={{ width: "100%", height: "100%", objectFit: "cover" }} />
   </GlassContent>
   <GlassProgressiveBlur edge="${options.edge}" size={260} ${props} />

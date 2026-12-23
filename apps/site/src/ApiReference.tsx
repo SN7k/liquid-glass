@@ -144,7 +144,7 @@ export function ApiReference({ kind }: { kind: ExampleKind }) {
   return <div className="api-reference documentation">
     <h3>API reference</h3>
     {sections.map((part) => <ReferencePart key={part.name} {...part} />)}
-    <p>GlassScene sets shared material, appearance and motion defaults. See the <a href="https://github.com/Glass-HQ/liquid-glass/tree/main/packages/liquid-glass#quick-start">scene setup guide</a>.</p>
+    <p>GlassScene sets shared material, appearance and motion defaults. See the <a href="https://github.com/SN7k/liquid-glass/tree/main/packages/liquid-glass#quick-start">scene setup guide</a>.</p>
     {kind === "toolbar" && <p>For toolbar menus, compose GlassMenuTrigger with GlassToolbarButton. See the <a href="#menu">menu example and props</a>.</p>}
     {kind !== "progressive-blur" && <p>For inherited props and behavior, see <a href={`https://base-ui.com/react/${kind === "surface" ? "utils/use-render" : `components/${kind === "buttons" ? "button" : kind === "tabs" ? "tabs" : kind}`}`}>the Base UI reference</a>.</p>}
     {kind === "menu" && <p>GlassMenuGroup, GlassMenuGroupLabel, GlassMenuSeparator, GlassMenuCheckboxItem, GlassMenuRadioGroup and GlassMenuRadioItem are also exported.</p>}

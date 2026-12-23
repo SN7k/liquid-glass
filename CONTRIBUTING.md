@@ -29,7 +29,7 @@ Title commits and PRs as [Conventional Commits](https://www.conventionalcommits.
 
 Update usage documentation when the API or requirements change. Keep implementation reports, audit logs, and scratch notes out of the repository. Include only source and assets we can distribute.
 
-Report vulnerabilities privately through [GitHub Security](https://github.com/Glass-HQ/liquid-glass/security/advisories/new).
+Report vulnerabilities privately through [GitHub Security](https://github.com/SN7k/liquid-glass/security/advisories/new).
 
 ## Releases
 
